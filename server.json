@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/github-repository-intelligence",
+  "title": "GitHub Repository Intelligence - GitHub Repository Scraper",
+  "description": "Search public GitHub repositories or fetch specific repo URLs with full README text, stars, forks, open issues, languages, topics, and license metadata via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-github-repository-intelligence-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/github-repository-intelligence",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/github-repository-intelligence",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

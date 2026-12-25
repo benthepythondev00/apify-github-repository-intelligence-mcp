@@ -1,0 +1,26 @@
+# GitHub Repository Intelligence MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for GitHub Repository Intelligence - GitHub Repository Scraper on Apify. Searches public GitHub repositories by GitHub search syntax or fetches up to 1,000 specific repository URLs, returning 28 to 29 structured fields per repo including stars, forks, watchers, open_issues, languages byte counts, topics, license, dates, and full decoded README text without managing pagination, raw README fallbacks, or headless browsers.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-github-repository-intelligence-mcp/blob/main/README.md): Overview, tool catalog, client setup configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-github-repository-intelligence-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-github-repository-intelligence-mcp/blob/main/python/github_repo_intel_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-github-repository-intelligence-mcp/blob/main/examples/live-sample-repositories.json): Verified live Apify dataset rows from build 1.0.57 runs t59xZqxylLhoRjWtD (direct mode) and GcUeNz1Ik7TNkQVXw (search mode).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-github-repository-intelligence-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/github-repository-intelligence): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-github-repository-intelligence-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `search_github_repositories`: Search public GitHub repositories using GitHub search syntax (language, stars, topic, org) and return 28 fields per repo including full README content.
+- `get_github_repositories`: Fetch specific public GitHub repositories by URL or owner/repo slug (up to 1,000 entries) with 29 fields per repo including source_url.
+- `extract_github_readmes`: Extract GitHub README documentation for RAG and LLM pipelines with optional minStars, licenseQuery, and maxReadmeChars budget controls.
+- `summarize_github_ecosystem`: Compute total stars, forks, open issues, primary languages, combined language bytes, license distribution, top topics, and top repositories.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/github-repository-intelligence
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/github-repository-intelligence
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~github-repository-intelligence/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25
