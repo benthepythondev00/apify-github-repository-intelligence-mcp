@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apify-github-repository-intelligence": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/apify-github-repository-intelligence-mcp/src/server.mjs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
